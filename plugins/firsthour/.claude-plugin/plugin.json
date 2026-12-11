@@ -1,0 +1,19 @@
+{
+  "name": "firsthour",
+  "version": "12.4.0",
+  "description": "FirstHour : configurez Claude Cowork en une heure. 5 étapes guidées : profil, mémoire de Claude et Design System, connecteurs, skills sur mesure, automatisations, dashboard live.",
+  "author": {
+    "name": "SmartView",
+    "url": "https://www.smartview.fr"
+  },
+  "homepage": "https://www.smartview.fr",
+  "license": "MIT",
+  "keywords": [
+    "firsthour",
+    "onboarding",
+    "setup",
+    "cowork",
+    "discovery",
+    "smartview"
+  ]
+}

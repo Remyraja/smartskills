@@ -1,0 +1,2 @@
+# Cle API Pexels (optionnel) - collez votre cle sur la ligne suivante
+

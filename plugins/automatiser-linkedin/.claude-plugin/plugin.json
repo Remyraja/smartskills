@@ -1,0 +1,16 @@
+{
+  "name": "automatiser-linkedin",
+  "version": "1.4.0",
+  "description": "Cree des posts LinkedIn dans VOTRE voix, pour tout metier. /startlinkedin apprend votre profil et votre style ; 2 commandes generent ensuite des posts complets (texte + commentaire + prompt image) en .docx. Signe SmartView.",
+  "author": {
+    "name": "SmartView"
+  },
+  "keywords": [
+    "linkedin",
+    "content",
+    "social-media",
+    "personal-branding",
+    "redaction",
+    "ia"
+  ]
+}

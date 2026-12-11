@@ -1,0 +1,9 @@
+{
+  "name": "memo-notion",
+  "version": "1.0.0",
+  "description": "Capture les idées marquantes d'une conversation dans une base Notion « Idées capturées » et produit des récapitulatifs des 7 derniers jours.",
+  "author": {
+    "name": "SmartView"
+  },
+  "keywords": ["notion", "idees", "memo", "capture", "knowledge"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "carrousel-insta",
+  "version": "2.1.0",
+  "description": "Génère des carrousels Instagram sur mesure pour n'importe quelle marque et n'importe quel thème : une mini histoire de 3 à 10 visuels JPG 1080x1350, aux couleurs, polices et logo définis à l'initialisation. Photos libres de droits Pexels. Placement du texte et traitement du logo pilotés par une mesure automatique des zones calmes de chaque photo (pas d'estimation visuelle manuelle). Trois commandes : initialisation de la charte, génération automatique (3 variantes), génération guidée.",
+  "author": {
+    "name": "SmartView"
+  },
+  "keywords": [
+    "instagram",
+    "carrousel",
+    "sur mesure",
+    "charte",
+    "pexels",
+    "marque"
+  ]
+}
