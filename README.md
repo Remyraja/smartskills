@@ -4,9 +4,9 @@ Dépôt central des skills et plugins SmartSkills.
 
 ## Contenu
 
-- `skills/` : un dossier par skill (chacun avec son `SKILL.md`)
+- `plugins/smartskills/skills/` : un dossier par skill (chacun avec son `SKILL.md`)
 - `plugins/` : un dossier par plugin (format marketplace Claude)
-- `.claude-plugin/` : catalogue de la marketplace et plugin `smartskills` (les 74 skills)
+- `.claude-plugin/marketplace.json` : catalogue de la marketplace
 
 ## Tout récupérer
 
@@ -21,7 +21,7 @@ Pour mettre à jour ensuite : `git pull`.
 Copier son dossier dans `~/.claude/skills/` :
 
 ```powershell
-Copy-Item -Recurse skills\<nom-du-skill> $env:USERPROFILE\.claude\skills\
+Copy-Item -Recurse plugins\smartskills\skills\<nom-du-skill> $env:USERPROFILE\.claude\skills\
 ```
 
 ## Installer un plugin
@@ -35,9 +35,9 @@ Dans Claude Code : `/plugin marketplace add Remyraja/smartskills`, puis `/plugin
 - `memo-notion`
 - `carrousel-insta`
 
-## Synchronisation avec l'organisation Claude
+## Installer toute la marketplace
 
-Ce dépôt est une marketplace (`.claude-plugin/marketplace.json`). Un propriétaire de l'organisation l'ajoute dans Paramètres de l'organisation > Plugins et skills > Ajouter > Synchroniser depuis GitHub, avec `Remyraja/smartskills`.
+Ce dépôt est une marketplace (`.claude-plugin/marketplace.json`). Dans Claude Code ou Cowork, ajoutez-la avec `Remyraja/smartskills`, puis installez le plugin voulu. Pour une organisation Claude, un administrateur peut importer les archives `.plugin` téléchargeables sur https://smartskills.smartview.fr (Paramètres de l'organisation > Plugins et skills > Ajouter > Importer un plug-in).
 
 ## Skills (74)
 

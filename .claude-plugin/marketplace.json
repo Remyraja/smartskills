@@ -2,7 +2,7 @@
   "name": "smartskills",
   "owner": { "name": "SmartView", "url": "https://www.smartview.fr" },
   "plugins": [
-    { "name": "smartskills", "source": "./", "description": "Les 74 skills de la bibliothèque SmartSkills.", "category": "productivity" },
+    { "name": "smartskills", "source": "./plugins/smartskills", "description": "Les 74 skills de la bibliothèque SmartSkills.", "category": "productivity" },
     { "name": "firsthour", "source": "./plugins/firsthour", "description": "FirstHour : configurer Claude Cowork en une heure, en 5 étapes guidées.", "category": "productivity" },
     { "name": "automatiser-linkedin", "source": "./plugins/automatiser-linkedin", "description": "Posts LinkedIn dans votre voix, à partir d'une idée ou de l'actualité.", "category": "marketing" },
     { "name": "memo-notion", "source": "./plugins/memo-notion", "description": "Capture des idées marquantes dans Notion et récapitulatifs hebdomadaires.", "category": "productivity" },

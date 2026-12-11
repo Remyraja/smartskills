@@ -1,6 +1,6 @@
 {
   "name": "smartskills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Bibliothèque SmartSkills : 74 skills SmartView (décision, rédaction, analyse, vérification, formation).",
   "author": { "name": "SmartView", "url": "https://www.smartview.fr" },
   "homepage": "https://smartskills.smartview.fr"
